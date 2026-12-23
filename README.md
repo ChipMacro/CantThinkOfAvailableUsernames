@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @CantThinkOfAvailableUsernames
+- 👋 Hi, I’m Chip Macro
 - yo FUCK lastpass
 <!---
 CantThinkOfAvailableUsernames/CantThinkOfAvailableUsernames is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
